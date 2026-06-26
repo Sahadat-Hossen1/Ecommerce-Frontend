@@ -2,7 +2,7 @@ import React, { useContext } from "react";
 import { useNavigate } from "react-router-dom";
 import { Product_Context } from "../ContextApi/ContextApi";
 
-export default function Card({ product, i }) {
+export default function  Card({ product, i }) {
   const { Counter, setCounter } = useContext(Product_Context);
   const navigate = useNavigate();
   const singleProducsNavigate = () => {
