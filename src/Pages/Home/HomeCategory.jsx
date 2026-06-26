@@ -51,7 +51,7 @@ export default function HomeCategory() {
           <h2 className="pl-2 upercase text-2xl xl:3xl font-serif font-semibold">
             Audio
           </h2>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-2 px-2 py-4 mx-auto  ">
+          <div className="mx-auto grid w-full max-w-6xl grid-cols-2 gap-3 px-3 py-4 sm:gap-4 md:grid-cols-3">
             {Audio.map((product, i) => (
               <Card product={product} key={i} i={i} />
             ))}
@@ -67,7 +67,7 @@ export default function HomeCategory() {
           <h3 className=" pl-2 uppercase text-2xl xl:3xl font-serif font-semibold">
             gaming
           </h3>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mx-2 py-4">
+          <div className="mx-auto grid w-full max-w-6xl grid-cols-2 gap-3 px-3 py-4 sm:gap-4 md:grid-cols-3">
             {Gaming.map((product, i) => (
               <Card product={product} key={i} i={i} />
             ))}
@@ -78,7 +78,7 @@ export default function HomeCategory() {
           <h4 className="pl-2 uppercase text-2xl xl:3xl font-serif font-semibold">
             mobile
           </h4>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mx-2 py-4">
+          <div className="mx-auto grid w-full max-w-6xl grid-cols-2 gap-3 px-3 py-4 sm:gap-4 md:grid-cols-3">
             {Mobile.map((product, i) => (
               <Card product={product} key={i} i={i} />
             ))}
@@ -90,7 +90,7 @@ export default function HomeCategory() {
             
             tv
           </h5>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mx-2 py-4">
+          <div className="mx-auto grid w-full max-w-6xl grid-cols-2 gap-3 px-3 py-4 sm:gap-4 md:grid-cols-3">
             {Tv.map((product, i) => (
               <Card product={product} key={i} i={i} />
             ))}

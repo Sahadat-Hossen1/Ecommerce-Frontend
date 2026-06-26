@@ -116,7 +116,7 @@ export default function Nav() {
         )}
         {/* for show shoping cart */}
         {isCart && (
-          <div className=" absolute top-0 right-1 w-1/2 md:w-1/4 100 transition-all duration-1000">
+          <div className="fixed inset-y-0 right-0 z-50 w-full max-w-md sm:w-[420px] transition-all duration-300">
             <ShopingCartSideBar isCart={isCart} toggleCart={toggleCart} />
           </div>
         )}

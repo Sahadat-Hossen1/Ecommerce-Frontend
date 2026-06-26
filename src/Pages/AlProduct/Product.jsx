@@ -12,9 +12,9 @@ export default function Product() {
           <h1 className="text-3xl font-bold text-red-600" >Search item not founded</h1>
         </div>
       ) : (
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-2 px-2 py-4 mx-auto  ">
+        <div className="mx-auto grid w-full max-w-7xl grid-cols-2 gap-3 px-3 py-4 sm:gap-4 sm:px-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
           {After_Filter_Product.map((product, i) => (
-            <Card product={product} i={i} />
+            <Card product={product} key={product.id} i={i} />
           ))}
         </div>
       )}

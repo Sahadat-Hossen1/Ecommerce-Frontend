@@ -16,12 +16,20 @@ export default function CheckOUt({total,toggleCart}) {
     navigate("/allproduct")
   }
   return (
-    <div className="flex flex-col border-t ">
-      <label className=" px-3 py-2 text-2xl text-amber-800">
-        Total:{total}{" "}
-      </label>
-      <button onClick={handleCheckOut} className="bg-gray-500 w-1/2 mx-auto py-2 text-xl uppercase rounded-3xl hover:bg-gray-400 hover:text-gray-600 ">
-        checkout{" "}
+    <div className="border-t border-gray-100 bg-white p-4 shadow-[0_-12px_30px_rgba(15,23,42,0.06)]">
+      <div className="mb-4 flex items-center justify-between">
+        <span className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+          Total
+        </span>
+        <label className="text-2xl font-bold text-gray-950">
+          ${total}
+        </label>
+      </div>
+      <button
+        onClick={handleCheckOut}
+        className="w-full rounded-xl bg-gray-950 py-3 text-base font-bold uppercase tracking-wide text-white transition hover:-translate-y-0.5 hover:bg-gray-800 hover:shadow-lg"
+      >
+        checkout
       </button>
     </div>
   );
