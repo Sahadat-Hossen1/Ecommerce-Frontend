@@ -41,46 +41,46 @@ export default function Nav() {
   // this for ul items
   const ulItems = (
     <>
-      <li className="font-serif hover:text-black text-gray-700 hover:bg-amber-100 rounded p-2">
+      <li className="rounded-xl px-3 py-2 text-sm font-semibold text-gray-600 transition hover:bg-white hover:text-gray-950 hover:shadow-sm">
         <NavLink to="/">home</NavLink>
       </li>
-      <li className="font-serif hover:text-black text-gray-700 hover:bg-amber-100 rounded p-2">
+      <li className="rounded-xl px-3 py-2 text-sm font-semibold text-gray-600 transition hover:bg-white hover:text-gray-950 hover:shadow-sm">
         <NavLink to="/about">about</NavLink>
       </li>
-      <li className="font-serif hover:text-black text-gray-700 hover:bg-amber-100 rounded p-2">
+      <li className="rounded-xl px-3 py-2 text-sm font-semibold text-gray-600 transition hover:bg-white hover:text-gray-950 hover:shadow-sm">
         <NavLink to="/allproduct">allproduct</NavLink>
       </li>
-      <li className="font-serif hover:text-black text-gray-700 hover:bg-amber-100 rounded p-2">
+      <li className="rounded-xl px-3 py-2 text-sm font-semibold text-gray-600 transition hover:bg-white hover:text-gray-950 hover:shadow-sm">
         <NavLink to="/contact">contact</NavLink>
       </li>
     </>
   );
   return (
-    <div className="flex justify-between bg-white shadow-2xs mb-2 md:mb-6">
-      <nav className="flex items-center justify-between  w-full py-3 px-2 relative">
+    <div className="flex w-full justify-between bg-transparent">
+      <nav className="relative mx-auto flex w-full max-w-7xl items-center justify-between px-3 py-3 sm:px-4 md:px-6 lg:px-8">
         {/* this is for nav logo  */}
-        <div className="flex items-center justify-center space-x-2">
+        <div className="flex items-center justify-center space-x-3">
           {!isOpen ? (
             <FiAlignJustify
-              className=" w-6 h-6 md:hidden "
+              className="h-10 w-10 rounded-xl p-2 text-gray-700 transition hover:bg-gray-100 hover:text-gray-950 md:hidden"
               onClick={toggleMenu}
             />
           ) : (
             <li onClick={toggleMenu}>
-              <MdClose className="w-6 h-6" />
+              <MdClose className="h-10 w-10 rounded-xl p-2 text-gray-700 transition hover:bg-gray-100 hover:text-gray-950" />
             </li>
           )}
 
-          <NavLink to="/" className="font-bold uppercase text-2xl">won shop</NavLink>
+          <NavLink to="/" className="rounded-xl px-1 text-xl font-extrabold uppercase tracking-wide text-gray-950 transition hover:text-gray-700 sm:text-2xl">won shop</NavLink>
         </div>
         {/* this is for desktop menu */}
-        <ul className="hidden md:flex space-x-4 px-3  uppercase font-semibold ">
+        <ul className="hidden items-center gap-1 rounded-2xl bg-gray-50/80 p-1 text-sm font-semibold uppercase tracking-wide text-gray-600 ring-1 ring-gray-100 md:flex">
           {ulItems}
         </ul>
         {/* this for mobile menu */}
         {isOpen && (
-          <div className=" absolute top-14 left-0 bg-gray-100  w-1/2 rounded-2xl ">
-            <ul className="flex flex-col space-y-1 font-semibold  uppercase  ">
+          <div className="absolute left-3 right-3 top-16 z-50 rounded-2xl border border-gray-100 bg-white/95 p-2 shadow-xl backdrop-blur md:hidden">
+            <ul className="flex flex-col gap-1 text-sm font-semibold uppercase tracking-wide">
               {ulItems}
             </ul>
           </div>
@@ -88,15 +88,15 @@ export default function Nav() {
 
         {/* this for nav icon */}
 
-        <div className="flex justify-end items-center space-x-4 pr-2">
-          <ul className="flex space-x-2">
+        <div className="flex items-center justify-end pr-1 sm:pr-2">
+          <ul className="flex items-center gap-1 sm:gap-2">
             {/* for search icon */}
-             <li onClick={toggleSearch} className=" relative ">
-              <FiSearch className="w-6 h-6" />
+             <li onClick={toggleSearch} className="relative grid h-10 w-10 cursor-pointer place-items-center rounded-xl text-gray-700 transition hover:bg-gray-100 hover:text-gray-950">
+              <FiSearch className="h-5 w-5 sm:h-6 sm:w-6" />
             </li>
-             <li onClick={toggleCart} className="relative  ">
-              <FiShoppingCart className="w-6 h-6 inline" />
-              <span className="bg-red-500 px-1.5 rounded-full text-[12px] absolute -top-2 left-3 ">
+             <li onClick={toggleCart} className="relative grid h-10 w-10 cursor-pointer place-items-center rounded-xl text-gray-700 transition hover:bg-gray-100 hover:text-gray-950">
+              <FiShoppingCart className="inline h-5 w-5 sm:h-6 sm:w-6" />
+              <span className="absolute -right-1 -top-1 grid min-h-5 min-w-5 place-items-center rounded-full bg-gray-950 px-1 text-[11px] font-bold leading-none text-white ring-2 ring-white">
                 {items}{" "}
               </span>
              </li>
@@ -107,7 +107,7 @@ export default function Nav() {
         </div>
         {/* for showing searchbar in nave */}
         {isOpenSearch && (
-          <div className=" absolute top-1/2 right-1 transform -translate-y-1/2 w-3/5 md:w-1/4  bg-gray-100 transition-all duration-1000">
+          <div className="absolute right-3 top-1/2 z-50 w-[min(80vw,360px)] -translate-y-1/2 rounded-2xl border border-gray-100 bg-white p-1 shadow-xl transition-all duration-300 md:right-6 md:w-96">
             <SearchBar
               isOpenSearch={isOpenSearch}
               toggleSearch={toggleSearch}

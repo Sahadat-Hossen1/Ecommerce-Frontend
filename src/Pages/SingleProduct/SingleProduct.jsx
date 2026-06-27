@@ -1,4 +1,4 @@
-import React, { useContext, useState } from "react";
+import React, { useContext } from "react";
 import { useParams } from "react-router-dom";
 
 import { Product_Context } from "../../Components/ContextApi/ContextApi";
@@ -58,48 +58,51 @@ export default function SingleProduct() {
     return <h1>Product not found </h1>;
   }
   return (
-    <div className="min-h-auto w-full bg-gray-100 px-4 py-10 flex justify-center">
-      <div className="flex flex-col bg-white shadow-2xl rounded-2xl p-6 gap-4">
+    <div className="min-h-screen w-full bg-gray-100 px-4 py-8 sm:py-10 flex justify-center">
+      <div className="flex w-full max-w-6xl flex-col gap-6 rounded-2xl bg-white p-4 shadow-lg ring-1 ring-black/5 sm:p-6 lg:p-8">
         {/* img & contens */}
-        <div className="flex flex-row ">
-          <div className="w-full h-[320px] sm:h-[380px] md:h-[420px] lg:h-[480px] overflow-hidden rounded-xl flex justify-center items-center bg-gray-50">
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-start">
+          <div className="flex w-full items-center justify-center overflow-hidden rounded-xl bg-gray-50 shadow-sm ring-1 ring-black/5 h-[280px] sm:h-[360px] md:h-[420px] lg:h-[520px] lg:w-[48%]">
             <img
               src={openedProduct?.image}
               alt=""
-              className="h-full object-contain"
+              className="h-full w-full object-contain p-4 sm:p-6 transition-transform duration-300 hover:scale-[1.02]"
             />
           </div>
           {/* contents */}
-          <div>
-            <h1 className="text-3xl font-bold mb-2">{openedProduct.model}</h1>
+          <div className="flex-1 space-y-4 lg:pt-2">
+            <h1 className="text-2xl font-semibold tracking-tight text-gray-900 sm:text-3xl lg:text-4xl">
+              {openedProduct.model}
+            </h1>
 
-            <p className="text-lg text-gray-600">
-              Brand:{" "}
-              <span className="uppercase font-semibold">
+            <p className="text-sm text-gray-500 sm:text-base">
+              Brand: {" "}
+              <span className="uppercase font-semibold text-gray-700">
                 {openedProduct.brand}
               </span>
             </p>
 
-            <p className="text-2xl text-green-600 font-bold mt-3">
+            <p className="text-2xl font-semibold text-emerald-600 sm:text-3xl">
               $ {openedProduct.price}
             </p>
 
-            <p className="text-xl font-semibold mt-4">{openedProduct.title}</p>
+            <p className="text-base leading-7 text-gray-700 sm:text-lg">
+              {openedProduct.title}
+            </p>
             {/* cunter */}
 
             {/* Buy Button */}
-            <div className="mt-6 flex-col space-y-4">
+            <div className="space-y-4 pt-2 sm:pt-4">
               {/* quantity Counter & total price */}
-              <div className="flex flex-row items-center justify-center gap-2">
+              <div className="flex flex-col gap-3 rounded-xl bg-gray-50 p-4 sm:flex-row sm:items-center sm:justify-between">
                 <QuantityCunter Counter={Counter} setCounter={setCounter} />
-                <h6 className="text-xl md:text-2xl lg:text-3xl font-semibold">
-                  Total Price:{totalPrice}{" "}
+                <h6 className="text-lg font-semibold text-gray-900 sm:text-xl lg:text-2xl">
+                  Total Price: {totalPrice} {" "}
                 </h6>
               </div>
               <button
                 onClick={() => AddToCartFunc(id)}
-                className="w-full py-3 bg-green-600 text-white rounded-xl text-lg font-semibold uppercase
-                     hover:bg-green-800 transition-all duration-200"
+                className="w-full rounded-xl bg-green-600 px-4 py-3 text-base font-semibold uppercase text-white transition-all duration-200 hover:bg-green-700 hover:shadow-md sm:text-lg"
               >
                 Add To Cart
               </button>

@@ -9,10 +9,10 @@ export default function Filter({ handle_filter_togol }) {
   
   return (
      <div
-      className="w-82  pl-4 overflow-y-auto sticky top-0 left-0"
+      className="h-full w-full overflow-y-auto px-4 py-4"
      > 
-      <div className="  flex justify-end ">
-        <MdClose className="w-6 h-6" onClick={handle_filter_togol} />
+      <div className="flex justify-end">
+        <MdClose className="h-9 w-9 rounded-xl p-2 text-gray-700 transition hover:bg-gray-100 hover:text-gray-950" onClick={handle_filter_togol} />
       </div>
       <div className="">
         <Filter_by_Price/>

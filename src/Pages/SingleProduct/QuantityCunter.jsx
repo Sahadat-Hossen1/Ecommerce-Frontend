@@ -13,11 +13,11 @@ export default function QuantityCunter({Counter,setCounter}) {
     setCounter(Counter +1)
   };
   return (
-    <div className="flex  text-4xl">
+    <div className="inline-flex items-center overflow-hidden rounded-xl border border-gray-200 bg-white text-2xl font-semibold text-gray-900 shadow-sm sm:text-3xl">
       {" "}
-      <button className="border px-3 hover:opacity-80" onClick={increseCounter}>-</button>
-      <span className="border px-3">{Counter} </span>
-      <button className="border px-3 hover:opacity-80" onClick={dicresCounter}>+</button>
+      <button className="px-4 py-2 transition-colors duration-200 hover:bg-gray-100 active:bg-gray-200" onClick={increseCounter}>-</button>
+      <span className="min-w-12 border-x border-gray-200 px-4 py-2 text-center">{Counter} </span>
+      <button className="px-4 py-2 transition-colors duration-200 hover:bg-gray-100 active:bg-gray-200" onClick={dicresCounter}>+</button>
     </div>
   );
 }

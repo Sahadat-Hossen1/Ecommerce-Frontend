@@ -26,8 +26,8 @@ export default function AllProduct() {
         
         {isOpen && (
           <div
-            className={` fixed top-0 left-0 min-h-[1200px] w-82  bg-amber-100 shadow-2xl 
-                transform  transition-all duration-900 ease-in-out
+            className={`fixed inset-y-0 left-0 z-[80] h-screen w-[min(88vw,320px)] overflow-y-auto bg-white shadow-2xl ring-1 ring-gray-200 
+                transform transition-all duration-300 ease-in-out
               `}
           >
             <Filter handle_filter_togol={handle_filter_togol} />

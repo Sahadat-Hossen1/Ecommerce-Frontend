@@ -8,7 +8,29 @@ A modern e-commerce frontend application built with React.js, featuring product 
 
 ## 📸 Screenshots
 
-![alt text](<src/assets/Screenshot (167).png>)![alt text](<src/assets/Screenshot (168).png>)![alt text](<src/assets/Screenshot (169).png>)
+### Home Page
+![Homepage](src/assets/homepage.png)
+
+### All Products Page
+![All Products Page](src/assets/allproductpage.png)
+
+### Sign In Page
+![Sign In Page](src/assets/signinpage.png)
+
+### Product Filtering & Shopping Cart
+![Sidebar Filter & Shopping Cart](src/assets/sidebar_filte&&shhoping_cart.png)
+
+### Profile Page
+![Profile Page](src/assets/profilePage.png)
+
+### About Page
+![About Page](src/assets/aboutpage.png)
+
+### Contact Page
+![Contact Page](src/assets/contactpage.png)
+
+### Footer
+![Footer](src/assets/footer.png)
 
 ## 🛠️ Tech Stack
 

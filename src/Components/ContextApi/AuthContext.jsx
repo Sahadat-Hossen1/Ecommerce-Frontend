@@ -71,7 +71,7 @@ export default function AuthContext({ children }) {
     setUser(null);
    
   };
-  console.log(User);
+  // console.log(User);
   
   //sending all variable to other components
   const Auth_info = {
