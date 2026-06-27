@@ -2,3 +2,14 @@
 @theme{
     --color-primary:red;
 }
+
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
